@@ -1,5 +1,7 @@
 # VoxOdds MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-softdevfz-voxodds-mcp-8905df1f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-softdevfz-voxodds-mcp-8905df1f)
+
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server for **[VoxOdds](https://voxodds.com)** — live prediction-market odds (Polymarket, Kalshi) with all-in executable quotes, fee-aware EV checks, verified resolution rules, and an audited AI-vs-market forecasting track record. Free, no API key.
 
 - **Endpoint:** `https://voxodds.com/mcp` (Streamable HTTP, JSON-RPC 2.0, stateless, no auth)
